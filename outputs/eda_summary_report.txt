@@ -1,0 +1,32 @@
+HR ANALYTICS DASHBOARD — EDA SUMMARY REPORT
+============================================================
+
+Generated on  : 2026-03-15 23:21
+Dataset Path  : C:\Users\LENOVO\Desktop\Hr project\HR_Analytics_Dashboard\data\HR_Dataset.csv
+Total Records : 500
+
+── KPIs ──
+  Attrition Rate   : 35.40%
+  Avg Salary       : $75,441
+  Median Salary    : $70,803
+  Avg Experience   : 6.1 years
+
+── Highest Attrition Departments ──
+  Sales               : 47.1%
+  HR                  : 44.7%
+  Marketing           : 40.0%
+
+── Gender Pay Gap ──
+  Male avg   : $78,947
+  Female avg : $71,016
+  Gap        : 10.0%
+  p-value    : 0.0007
+
+── Charts Generated ──
+  1. 01_salary_distribution.png
+  2. 02_attrition_by_department.png
+  3. 03_correlation_heatmap.png
+  4. 04_experience_vs_salary.png
+  5. 05_gender_distribution.png
+  6. 06_hiring_trend.png
+  7. 07_performance_by_dept.png

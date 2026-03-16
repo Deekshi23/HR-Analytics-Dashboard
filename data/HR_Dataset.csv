@@ -1,0 +1,511 @@
+Employee_ID,Name,Department,Job_Role,Gender,Age,Salary,Experience_Years,Joining_Date,Performance_Rating,Attrition,Education_Level,Location
+EMP2824,Patricia Flores,Engineering,Data Engineer,Male,38,119524.0,11,2015-11-24,4.0,Yes,Bachelor's,New York
+EMP2535,Sandra Robinson,Marketing,Marketing Manager,Female,26,50768.0,1,2024-04-15,4.0,Yes,Master's,San Francisco
+EMP7924,Amanda Scott,Engineering,DevOps Engineer,Male,47,85278.0,1,2024-02-12,4.0,No,Master's,San Francisco
+EMP8527,Jonathan Thomas,Legal,Compliance Officer,Male,30,81862.0,2,2023-11-20,4.0,No,Bachelor's,New York
+EMP1750,Raymond Robinson,Operations,Operations Manager,Female,36,42652.0,6,2020-07-09,4.0,Yes,Bachelor's,San Francisco
+EMP5374,Heather Coleman,Sales,Sales Manager,Female,41,38591.0,3,2023-03-15,5.0,No,Master's,San Francisco
+EMP6313,Linda Robinson,Operations,Logistics Coordinator,Male,27,45000.0,2,2024-04-19,4.0,No,Master's,Seattle
+EMP8517,Charles King,Engineering,DevOps Engineer,Female,29,89134.0,4,2021-10-13,5.0,Yes,Bachelor's,Dallas
+EMP1771,Joseph Martin,Sales,Sales Manager,Male,30,56621.0,5,2021-07-13,3.0,No,Bachelor's,Boston
+EMP1188,Maria Patterson,Engineering,DevOps Engineer,Female,30,80068.0,1,2024-02-10,3.0,No,Master's,Austin
+EMP9201,Daniel Murphy,IT,Network Engineer,Male,30,68743.0,1,2025-03-12,4.0,No,Master's,Boston
+EMP1009,Scott Adams,Marketing,Marketing Manager,Female,30,60359.0,7,2018-04-02,3.0,Yes,Master's,Dallas
+EMP2133,Jonathan Taylor,Engineering,QA Engineer,Female,41,85085.0,6,2020-05-17,3.0,Yes,Bachelor's,San Francisco
+EMP4295,Julie Flores,Finance,CFO,Female,57,77889.0,5,2020-09-15,2.0,Yes,Master's,Chicago
+EMP4608,James Martinez,Sales,Sales Executive,Male,40,47195.0,2,2024-06-03,3.0,Yes,Bachelor's,Boston
+EMP3167,Patrick Peterson,Marketing,Marketing Manager,Female,26,44484.0,1,2024-04-04,3.0,No,Bachelor's,San Francisco
+EMP1887,Gregory Wood,Legal,Legal Counsel,Male,31,99071.0,3,2022-02-08,2.0,No,Bachelor's,Chicago
+EMP5563,Kathleen Young,IT,IT Support,Male,25,61820.0,2,2024-01-21,5.0,No,PhD,Dallas
+EMP4872,Nancy Evans,Marketing,Marketing Manager,Female,29,48944.0,1,2025-03-13,3.0,No,Master's,Austin
+EMP7930,Heather Hughes,Legal,Compliance Officer,Male,39,128910.0,12,2013-04-02,3.0,No,Master's,New York
+EMP1821,Justin Cook,Marketing,Content Strategist,Male,28,60082.0,5,2021-03-03,3.0,No,Bachelor's,New York
+EMP5033,Justin James,Engineering,Software Engineer,Male,22,87909.0,1,2024-05-07,4.0,No,Bachelor's,Chicago
+EMP5915,Ryan Green,IT,IT Support,Male,26,56344.0,3,2023-02-18,2.0,Yes,PhD,New York
+EMP5002,Deborah Torres,Engineering,DevOps Engineer,Female,41,108649.0,9,2017-11-27,5.0,Yes,Master's,Austin
+EMP2891,Jessica Washington,Marketing,SEO Analyst,Male,37,71471.0,11,2015-12-11,2.0,No,Bachelor's,Seattle
+EMP5114,Michael Lopez,Sales,Account Manager,Male,46,81051.0,12,2013-03-21,5.0,Yes,Bachelor's,San Francisco
+EMP8007,Pamela Johnson,Engineering,Data Engineer,Male,22,85709.0,1,2024-10-18,2.0,Yes,Bachelor's,Dallas
+EMP1653,Melissa Clark,Sales,Sales Manager,Male,23,47703.0,1,2024-10-24,2.0,No,,Dallas
+EMP3900,Jose Brown,Engineering,DevOps Engineer,Female,33,94805.0,5,2020-11-28,2.0,Yes,Master's,Seattle
+EMP1634,Jacob Lewis,Engineering,QA Engineer,Male,28,85090.0,1,2025-04-01,4.0,No,Bachelor's,New York
+EMP5573,Brian Bennett,Marketing,Content Strategist,Female,28,56987.0,5,2020-01-04,2.0,No,PhD,New York
+EMP2776,Scott Edwards,HR,HR Executive,Male,39,78330.0,14,2012-07-19,3.0,Yes,Bachelor's,Boston
+EMP9821,Maria Patterson,IT,Network Engineer,Female,30,77893.0,7,2018-07-03,5.0,No,Master's,New York
+EMP5920,Nicholas Flores,Sales,Account Manager,Male,45,105825.0,20,2005-09-05,3.0,No,Bachelor's,San Francisco
+EMP3851,Brandon Torres,HR,Talent Acquisition Specialist,Female,29,43386.0,2,2023-05-07,3.0,No,Bachelor's,Seattle
+EMP4501,Shirley Reed,Operations,Supply Chain Analyst,Male,45,80576.0,19,2007-05-17,4.0,No,Bachelor's,Dallas
+EMP4848,Gregory Flores,Engineering,Data Engineer,Male,35,,6,2020-04-16,3.0,No,Bachelor's,San Francisco
+EMP4185,Julie Perry,Finance,Accountant,Male,31,68752.0,3,2023-02-25,,Yes,PhD,Boston
+EMP8611,Michael Ward,Engineering,Software Engineer,Male,33,104248.0,6,2019-11-17,5.0,No,PhD,Seattle
+EMP9270,Eric Howard,Finance,Financial Analyst,Female,27,81042.0,4,2021-08-09,4.0,No,Master's,Seattle
+EMP4919,Emily Stewart,Engineering,DevOps Engineer,Male,22,78990.0,1,2024-06-18,1.0,Yes,Bachelor's,Chicago
+EMP4505,William Parker,Finance,CFO,Male,35,81514.0,7,2019-04-27,3.0,No,Master's,San Francisco
+EMP1320,Emma Carter,Finance,Accountant,Male,33,69226.0,2,2023-07-18,4.0,No,Master's,Chicago
+EMP8999,Mark Wright,Finance,Financial Analyst,Male,37,74345.0,4,2021-12-06,4.0,No,PhD,Boston
+EMP1441,Ronald Ramirez,Marketing,Marketing Manager,Male,44,66661.0,5,2020-03-28,3.0,Yes,Bachelor's,Chicago
+EMP8449,Michelle Baker,Operations,Logistics Coordinator,Male,28,60335.0,4,2021-05-27,1.0,Yes,Bachelor's,Austin
+EMP4673,Janet Rodriguez,Operations,Supply Chain Analyst,Male,39,59733.0,2,2024-04-07,4.0,No,Bachelor's,Seattle
+EMP2874,Larry Ramirez,Finance,Accountant,Female,31,71668.0,2,2024-10-20,4.0,No,Bachelor's,Austin
+EMP2771,Justin Brown,IT,Network Engineer,Female,35,70070.0,9,2016-07-23,3.0,No,Bachelor's,San Francisco
+EMP5941,Maria James,Operations,Supply Chain Analyst,Female,35,46489.0,3,2022-09-14,1.0,No,High School,Seattle
+EMP9031,Jessica Edwards,Legal,Compliance Officer,Female,26,87478.0,3,2022-03-24,,No,PhD,Dallas
+EMP8921,Kathleen Edwards,Operations,Supply Chain Analyst,Male,39,50179.0,3,2023-02-09,4.0,Yes,Bachelor's,Boston
+EMP7209,Amanda Brown,Marketing,SEO Analyst,Male,28,60003.0,5,2021-06-26,2.0,Yes,Master's,Austin
+EMP1166,Eric Harris,Engineering,QA Engineer,Male,32,105772.0,6,2020-12-16,3.0,No,Master's,New York
+EMP5820,Mark Phillips,Sales,Account Manager,Female,36,65835.0,7,2018-08-18,3.0,No,Bachelor's,San Francisco
+EMP8434,Paul Flores,Engineering,Software Engineer,Female,32,103139.0,9,2016-02-24,4.0,Yes,Bachelor's,Seattle
+EMP5530,Patrick Ramirez,Legal,Compliance Officer,Female,37,94819.0,5,2021-05-08,,No,Bachelor's,New York
+EMP1893,Stephen Nguyen,Sales,Sales Executive,Female,45,83699.0,20,2005-02-28,2.0,No,Bachelor's,New York
+EMP5136,Amy Anderson,Operations,Logistics Coordinator,Male,37,65182.0,9,2017-03-05,4.0,No,Bachelor's,Chicago
+EMP2940,Pamela Parker,Sales,Sales Manager,Male,36,,1,2024-08-15,2.0,No,Bachelor's,Boston
+EMP1986,Brandon Flores,Engineering,Data Engineer,Female,37,67177.0,1,2024-11-03,2.0,Yes,High School,Seattle
+EMP8699,Donna Jones,Engineering,DevOps Engineer,Female,36,89496.0,9,2016-02-22,2.0,No,Master's,Dallas
+EMP4241,Eric Anderson,Marketing,Content Strategist,Male,25,58397.0,2,2023-03-03,1.0,No,Master's,Dallas
+EMP5728,Jeffrey Thomas,Finance,Accountant,Female,28,61328.0,4,2021-09-18,1.0,Yes,Bachelor's,Austin
+EMP5102,Patricia Lopez,Engineering,Software Engineer,Female,42,129053.0,13,2012-10-02,2.0,No,Bachelor's,Austin
+EMP3973,Justin Edwards,SALES,Account Manager,Female,28,42995.0,2,2023-06-14,4.0,No,Bachelor's,San Francisco
+EMP9117,Andrew Barnes,IT,Network Engineer,Male,27,61534.0,4,2022-06-09,3.0,No,Bachelor's,Boston
+EMP1018,Raymond Cox,Finance,Financial Analyst,Male,42,100727.0,12,2013-10-25,3.0,No,Bachelor's,Austin
+EMP9998,Thomas Torres,Finance,CFO,Male,35,97584.0,7,2019-11-20,4.0,No,Bachelor's,New York
+EMP7684,Susan Lewis,Legal,Legal Counsel,Male,23,82912.0,1,2025-11-27,2.0,No,,San Francisco
+EMP5479,Laura Cook,Legal,Legal Counsel,Male,26,93922.0,3,2023-07-07,5.0,No,Master's,Dallas
+EMP2143,Emily Parker,HR,Talent Acquisition Specialist,Male,34,69597.0,11,2015-05-24,2.0,No,PhD,Seattle
+EMP3434,Cynthia Richardson,Marketing,SEO Analyst,Female,28,50868.0,5,2020-08-11,5.0,Yes,Bachelor's,Dallas
+EMP7730,Jennifer Green,Operations,Supply Chain Analyst,Female,27,46410.0,3,2022-07-22,4.0,Yes,PhD,Chicago
+EMP9229,Virginia Nelson,IT,System Administrator,Male,36,82044.0,8,2017-01-24,2.0,No,,New York
+EMP8692,Kimberly Baker,Sales,Account Manager,Female,36,70001.0,13,2012-11-28,5.0,No,Master's,Seattle
+EMP9864,John Kelly,Engineering,DevOps Engineer,Female,35,102627.0,11,2015-07-04,4.0,Yes,Bachelor's,Austin
+EMP1474,Jennifer Adams,Operations,Logistics Coordinator,Male,41,78570.0,13,2012-03-08,3.0,No,Master's,Chicago
+EMP3868,David Brooks,IT,Network Engineer,Female,23,49677.0,1,2024-10-05,3.0,No,Master's,Dallas
+EMP8622,Andrew Henderson,Marketing,Marketing Manager,Male,37,83288.0,13,2012-10-10,3.0,No,Bachelor's,Dallas
+EMP5949,Margaret Roberts,IT,IT Support,Male,39,130000.0,13,2012-10-10,5.0,No,PhD,San Francisco
+EMP7484,Emily Johnson,Marketing,Content Strategist,Female,45,95207.0,18,2008-10-24,5.0,No,Master's,Boston
+EMP6772,Mark Price,Engineering,DevOps Engineer,Female,32,95837.0,4,2022-11-04,3.0,No,Bachelor's,Boston
+EMP6977,Joyce Taylor,Engineering,DevOps Engineer,Male,36,75000.0,1,2024-03-07,2.0,No,PhD,Boston
+EMP9221,Paul Perez,Engineering,QA Engineer,Female,53,77592.0,7,2018-12-28,2.0,No,Bachelor's,Chicago
+EMP7511,Pamela Campbell,Engineering,QA Engineer,Male,31,79835.0,1,2025-08-12,4.0,No,Master's,Dallas
+EMP7086,Jessica Henderson,Engineering,Software Engineer,Female,31,87372.0,2,2023-10-08,3.0,No,Master's,San Francisco
+EMP7689,Joseph Moore,Engineering,Software Engineer,Male,47,101488.0,6,2019-02-04,2.0,No,Bachelor's,Austin
+EMP9850,Laura Ramirez,Operations,Operations Manager,Female,29,44214.0,1,2025-08-20,5.0,Yes,Bachelor's,Seattle
+EMP8285,Donald Campbell,Engineering,DevOps Engineer,Male,54,168413.0,16,2009-01-13,3.0,No,PhD,Dallas
+EMP8450,Susan Barnes,Engineering,Software Engineer,Male,22,80676.0,1,2024-04-05,4.0,Yes,Master's,Boston
+EMP4394,Virginia Ramirez,Operations,Operations Manager,Male,31,45000.0,1,2025-10-01,2.0,No,,Boston
+EMP5106,Daniel Anderson,Sales,Sales Executive,Male,39,67802.0,7,2018-04-19,3.0,Yes,Bachelor's,San Francisco
+EMP7897,Anna Anderson,Operations,Logistics Coordinator,Male,32,49378.0,3,2022-09-19,2.0,No,PhD,New York
+EMP9543,Joshua Morris,Sales,Sales Executive,Male,49,94893.0,16,2009-07-14,4.0,No,PhD,New York
+EMP2323,Michelle Watson,Engineering,Data Engineer,Male,38,136320.0,10,2015-07-20,3.0,No,Master's,New York
+EMP4522,Sharon Flores,IT,System Administrator,Male,22,55191.0,1,2024-07-14,4.0,No,Bachelor's,Austin
+EMP7132,Lisa Coleman,IT,IT Support,Male,33,68857.0,1,2025-02-14,1.0,No,Master's,Boston
+EMP1982,Virginia Ward,Marketing,Content Strategist,Male,22,50000.0,1,2024-11-25,3.0,No,Bachelor's,Austin
+EMP6119,Melissa Wilson,Marketing,Marketing Manager,Male,22,50000.0,1,2024-04-28,2.0,No,Bachelor's,Dallas
+EMP5564,Emma Lewis,Operations,Supply Chain Analyst,Female,31,49751.0,3,2023-10-22,2.0,Yes,Master's,Austin
+EMP6567,Brian Smith,Engineering,Data Engineer,Female,35,,11,2014-02-05,5.0,Yes,Bachelor's,Seattle
+EMP7878,Ryan Baker,Engineering,DevOps Engineer,Female,27,74220.0,1,2025-01-05,,No,Bachelor's,San Francisco
+EMP7947,Gary Watson,finance,Accountant,Male,33,82096.0,6,2020-06-14,2.0,No,Master's,Boston
+EMP6053,Jennifer Lewis,Finance,CFO,Male,35,83164.0,5,2021-05-07,4.0,No,Bachelor's,New York
+EMP1126,Angela Washington,Finance,Financial Analyst,Male,30,90108.0,4,2022-09-18,4.0,No,Bachelor's,Dallas
+EMP1693,Sharon Williams,Finance,Financial Analyst,Female,33,96661.0,10,2015-10-13,3.0,Yes,High School,Austin
+EMP3815,Christine Morris,IT,System Administrator,Male,31,65328.0,3,2023-04-14,3.0,No,Bachelor's,Austin
+EMP6562,Mark Nelson,Operations,Operations Manager,Male,30,50993.0,1,2025-09-17,2.0,No,Bachelor's,Dallas
+EMP3419,Donald Wilson,Engineering,Data Engineer,Male,42,167665.0,17,2009-11-03,3.0,No,Bachelor's,Dallas
+EMP8354,Maria Torres,Sales,Sales Manager,Male,41,62927.0,6,2019-03-15,1.0,Yes,,Austin
+EMP1920,Melissa Murphy,Engineering,QA Engineer,Male,39,120396.0,13,2013-06-27,2.0,No,PhD,New York
+EMP9307,Stephanie Rogers,Sales,Sales Manager,Female,34,50924.0,5,2020-10-21,,No,PhD,Seattle
+EMP2695,Amanda Long,Engineering,Data Engineer,Male,29,111842.0,6,2019-08-17,3.0,Yes,Bachelor's,Austin
+EMP7347,Jose Baker,Sales,Sales Executive,Female,33,64758.0,8,2017-02-11,4.0,Yes,Master's,San Francisco
+EMP3463,Kevin Hernandez,Sales,Sales Executive,Female,31,63695.0,8,2017-11-23,2.0,No,Bachelor's,Boston
+EMP7171,Samuel Nelson,Operations,Supply Chain Analyst,Female,45,56380.0,8,2018-11-22,,No,Bachelor's,Chicago
+EMP6598,Gary Harris,Engineering,Data Engineer,Male,33,,1,2024-02-17,4.0,No,Master's,New York
+EMP6517,Christine Taylor,Sales,Sales Executive,Male,37,83696.0,14,2012-12-15,1.0,Yes,Master's,Seattle
+EMP5668,Evelyn Flores,Engineering,Data Engineer,Male,50,134110.0,11,2014-04-12,4.0,No,Bachelor's,Dallas
+EMP5616,Timothy Murphy,Marketing,Marketing Manager,Female,26,,3,2023-05-02,4.0,No,Bachelor's,Dallas
+EMP9452,Sarah Torres,Engineering,Data Engineer,Male,41,147205.0,15,2011-07-03,,No,Bachelor's,Austin
+EMP1436,Laura Miller,Finance,Accountant,Male,34,60000.0,1,2025-06-08,1.0,No,Master's,San Francisco
+EMP6493,Charles Moore,Engineering,QA Engineer,Female,22,86216.0,1,2025-12-16,1.0,Yes,Bachelor's,Dallas
+EMP3449,Stephen Hughes,Sales,Account Manager,Male,28,41811.0,1,2024-04-10,2.0,Yes,Master's,Boston
+EMP8489,William Anderson,IT,System Administrator,Female,39,64953.0,2,2024-11-17,4.0,No,High School,Austin
+EMP4941,Emma Parker,Engineering,Software Engineer,Male,36,75185.0,1,2024-02-17,3.0,No,Bachelor's,New York
+EMP7397,Jacob Garcia,Sales,Account Manager,Male,39,50448.0,2,2024-06-26,1.0,Yes,Master's,New York
+EMP6447,Karen Garcia,HR,HR Executive,Female,23,44013.0,1,2025-11-15,3.0,Yes,Bachelor's,San Francisco
+EMP8498,John Nguyen,Engineering,Data Engineer,Female,29,82758.0,1,2024-05-17,4.0,No,High School,San Francisco
+EMP4131,Andrew Rivera,IT,IT Support,Female,37,80413.0,6,2019-05-04,3.0,No,Bachelor's,Seattle
+EMP6554,Betty Bell,Sales,Account Manager,Female,32,51633.0,5,2020-02-24,3.0,No,Bachelor's,Austin
+EMP6262,Jessica Hernandez,HR,HR Executive,Male,37,59439.0,11,2014-03-23,3.0,No,Master's,Austin
+EMP8126,Emily Price,Legal,Legal Counsel,Male,38,100081.0,6,2019-06-17,4.0,No,PhD,Chicago
+EMP8179,John Taylor,Engineering,DevOps Engineer,Male,40,88116.0,4,2022-10-05,4.0,No,Bachelor's,Dallas
+EMP2259,Emma Moore,Marketing,SEO Analyst,Male,35,86550.0,12,2013-04-04,1.0,Yes,Bachelor's,Boston
+EMP2929,Kimberly King,Sales,Sales Executive,Female,35,65106.0,12,2013-12-16,2.0,Yes,Bachelor's,San Francisco
+EMP8292,Susan Coleman,Legal,Compliance Officer,Female,53,127136.0,17,2009-09-18,2.0,Yes,Master's,San Francisco
+EMP3852,George Bailey,Engg,Data Engineer,Female,52,116718.0,15,2011-08-01,3.0,No,PhD,Chicago
+EMP2412,William Flores,Finance,CFO,Female,34,87672.0,7,2018-07-27,2.0,No,Bachelor's,Seattle
+EMP9476,Brian Taylor,IT,Network Engineer,Female,28,55968.0,3,2023-03-14,4.0,No,Bachelor's,Austin
+EMP3697,Christopher Adams,IT,IT Support,Male,43,55000.0,2,2023-02-09,2.0,No,Bachelor's,San Francisco
+EMP5961,Brandon Richardson,Engineering,Data Engineer,Female,37,107449.0,5,2021-03-22,5.0,No,PhD,New York
+EMP1464,David Garcia,IT,Network Engineer,Male,39,70211.0,3,2023-10-14,3.0,Yes,Master's,Boston
+EMP5745,Samuel Hill,Marketing,Content Strategist,Male,24,61996.0,1,2024-02-23,1.0,Yes,Bachelor's,Chicago
+EMP6573,Katherine Jackson,HR,Talent Acquisition Specialist,Male,34,59472.0,9,2016-07-05,4.0,No,Bachelor's,Chicago
+EMP8642,Sarah Wright,Finance,Financial Analyst,Male,22,72210.0,1,2024-07-28,3.0,No,Master's,Chicago
+EMP6364,Emma Patterson,HR,HR Manager,Male,37,59205.0,7,2018-08-10,3.0,Yes,Bachelor's,Seattle
+EMP4944,Sandra Gray,HR,HR Manager,Male,22,45000.0,1,2024-05-18,1.0,Yes,Bachelor's,Austin
+EMP6992,Rebecca Campbell,Engineering,Software Engineer,Female,37,125281.0,14,2012-06-18,3.0,No,Bachelor's,Dallas
+EMP2946,Thomas Gonzalez,Finance,Accountant,Female,35,90687.0,10,2015-03-07,3.0,Yes,High School,San Francisco
+EMP6456,Jacob Rivera,Finance,CFO,Female,32,54711.0,2,2024-06-20,3.0,No,Master's,Boston
+EMP6511,Nicholas Bailey,Marketing,Content Strategist,Female,35,54917.0,3,2022-01-12,2.0,Yes,Bachelor's,San Francisco
+EMP8775,Kimberly Wood,Operations,Supply Chain Analyst,Female,43,63154.0,8,2018-10-16,3.0,No,Master's,Chicago
+EMP4968,John Peterson,IT,IT Support,Male,37,73086.0,8,2017-06-14,2.0,No,Bachelor's,Dallas
+EMP8726,Raymond Hughes,Engineering,Data Engineer,Male,35,140001.0,11,2014-11-16,3.0,No,Bachelor's,Boston
+EMP6608,Brenda Rivera,Sales,Sales Manager,Female,51,107907.0,22,2003-10-16,3.0,No,Bachelor's,Austin
+EMP5735,Alexander Clark,Sales,Account Manager,Male,26,42037.0,1,2024-09-26,4.0,Yes,Master's,Boston
+EMP7220,Ronald Hall,Legal,Legal Counsel,Male,40,134604.0,12,2013-12-03,3.0,No,Bachelor's,Seattle
+EMP4310,Jonathan Wright,IT,Network Engineer,Male,31,56014.0,1,2025-10-24,3.0,Yes,Master's,Boston
+EMP4697,Diane Robinson,Engineering,QA Engineer,Male,43,89500.0,8,2017-02-22,4.0,Yes,Master's,Chicago
+EMP7666,Janet Reed,Finance,Financial Analyst,Female,42,79375.0,7,2018-06-10,5.0,Yes,Master's,Boston
+EMP1611,Daniel Parker,IT,IT Support,Female,47,79595.0,10,2016-07-26,5.0,No,PhD,New York
+EMP1151,Joshua Torres,Sales,Account Manager,Male,42,104133.0,19,2006-03-28,4.0,Yes,Master's,Austin
+EMP3662,Joyce Morris,Sales,Sales Manager,Male,22,42960.0,1,2024-05-19,4.0,Yes,Master's,San Francisco
+EMP7643,Eric Bailey,HR,HR Executive,Female,34,49544.0,4,2022-03-16,2.0,Yes,Bachelor's,Dallas
+EMP6400,Joshua Gray,Sales,Sales Executive,Male,24,,1,2024-12-08,,Yes,Bachelor's,Seattle
+EMP9233,Alexander Flores,Sales,Sales Manager,Female,26,43897.0,2,2023-06-20,5.0,No,Bachelor's,Boston
+EMP7121,Laura Perry,Marketing,SEO Analyst,Female,34,72433.0,8,2018-04-22,4.0,Yes,Bachelor's,San Francisco
+EMP6927,Barbara Torres,Engineering,Data Engineer,Female,31,72825.0,1,2025-03-11,3.0,No,Master's,Seattle
+EMP2489,Shirley Flores,Operations,Logistics Coordinator,Male,30,45114.0,2,2023-08-19,1.0,No,Master's,San Francisco
+EMP1356,Ronald Allen,Operations,Supply Chain Analyst,Male,23,46099.0,1,2025-01-14,3.0,Yes,PhD,New York
+EMP8734,John Torres,Finance,Financial Analyst,Female,50,59027.0,1,2024-06-13,5.0,No,Bachelor's,San Francisco
+EMP9835,Karen Wood,IT,IT Support,Male,39,68348.0,2,2023-09-05,4.0,Yes,High School,New York
+EMP5888,Kathleen Henderson,Sales,Account Manager,Male,34,67279.0,9,2017-04-15,3.0,Yes,PhD,San Francisco
+EMP2848,John Barnes,Finance,Financial Analyst,Male,29,71094.0,2,2024-02-20,1.0,No,Master's,New York
+EMP5009,Raymond Garcia,Finance,Financial Analyst,Male,32,62816.0,6,2020-03-17,5.0,No,PhD,Boston
+EMP6224,Emma James,Operations,Logistics Coordinator,Male,29,45000.0,5,2021-11-17,2.0,Yes,Bachelor's,Boston
+EMP3869,Benjamin Henderson,Finance,Accountant,Male,39,95275.0,9,2016-11-22,3.0,No,Master's,Seattle
+EMP3444,Joshua Carter,Engineering,QA Engineer,Male,27,84062.0,2,2024-05-28,4.0,No,PhD,Boston
+EMP7761,Laura Ward,Marketing,SEO Analyst,Male,22,53466.0,1,2025-06-21,1.0,Yes,Bachelor's,Boston
+EMP4120,Michael Wright,HR,Talent Acquisition Specialist,Female,33,49673.0,4,2022-04-26,4.0,No,Bachelor's,Dallas
+EMP6455,Joshua Johnson,Engineering,Data Engineer,Female,29,69591.0,1,2025-12-25,2.0,No,Bachelor's,Chicago
+EMP6269,Andrew Carter,finance,CFO,Male,36,100813.0,9,2016-06-17,4.0,No,Master's,San Francisco
+EMP6246,Anthony Mitchell,HR,HR Manager,Female,34,47366.0,1,2025-12-05,3.0,No,Master's,Austin
+EMP3497,Margaret Nelson,Engineering,Data Engineer,Male,53,165878.0,18,2007-05-25,5.0,No,Master's,Seattle
+EMP8550,Nancy Hughes,Operations,Operations Manager,Male,26,46105.0,1,2024-03-18,5.0,No,Bachelor's,Dallas
+EMP2217,Catherine Miller,Operations,Logistics Coordinator,Male,46,63439.0,14,2012-02-23,2.0,Yes,Bachelor's,New York
+EMP8916,Raymond Morgan,Engineering,QA Engineer,Male,23,83658.0,1,2024-09-10,1.0,No,Master's,Dallas
+EMP3937,Jessica Gonzalez,Marketing,Marketing Manager,Male,31,51369.0,2,2023-06-09,4.0,Yes,PhD,Seattle
+EMP4984,Heather Lewis,Engineering,Software Engineer,Female,30,69940.0,2,2024-02-13,3.0,Yes,High School,Chicago
+EMP2354,Angela Edwards,Sales,Account Manager,Female,22,41678.0,1,2025-09-02,5.0,No,,Austin
+EMP1762,Barbara Coleman,IT,Network Engineer,Female,33,70441.0,10,2016-03-28,,No,Master's,San Francisco
+EMP7525,Barbara Hill,Engineering,Data Engineer,Female,36,86122.0,4,2021-11-18,4.0,Yes,PhD,San Francisco
+EMP2284,Nicholas Washington,Legal,Legal Counsel,Male,39,115487.0,15,2011-02-11,3.0,No,Master's,Dallas
+EMP6347,Patricia Price,Engineering,QA Engineer,Male,51,121308.0,7,2018-09-13,3.0,No,Master's,New York
+EMP5839,Dorothy Long,Engineering,DevOps Engineer,Male,29,88158.0,2,2024-12-13,3.0,Yes,High School,Austin
+EMP8286,George Wright,Engineering,Software Engineer,Male,37,75000.0,4,2021-09-18,3.0,Yes,Bachelor's,Boston
+EMP2524,Scott James,Operations,Logistics Coordinator,Male,37,50026.0,5,2020-07-25,1.0,No,,Chicago
+EMP9537,Nancy Coleman,Finance,Financial Analyst,Male,25,65302.0,1,2024-08-05,1.0,No,Bachelor's,Seattle
+EMP2260,George Allen,IT,Network Engineer,Female,29,57457.0,3,2023-08-04,1.0,Yes,Master's,Seattle
+EMP6399,Jeffrey Nelson,Finance,CFO,Female,30,78920.0,5,2021-05-11,4.0,No,Bachelor's,Seattle
+EMP6228,Donna Flores,Sales,Account Manager,Female,39,68153.0,8,2018-06-13,4.0,No,PhD,Chicago
+EMP9939,Betty Coleman,Operations,Operations Manager,Female,22,41573.0,1,2024-12-07,2.0,No,Master's,Dallas
+EMP7703,Gregory Bell,Engineering,DevOps Engineer,Male,37,125718.0,14,2012-12-14,4.0,Yes,PhD,Seattle
+EMP7566,Jonathan Murphy,IT,Network Engineer,Male,38,108853.0,13,2013-06-23,5.0,No,Master's,New York
+EMP2791,Dorothy Barnes,Sales,Sales Executive,Female,37,45072.0,3,2023-10-21,3.0,No,PhD,Seattle
+EMP2735,Mary Gonzalez,Engineering,Data Engineer,Male,32,105135.0,8,2017-08-25,4.0,No,Bachelor's,New York
+EMP8909,Jessica Nguyen,Finance,Financial Analyst,Male,37,98535.0,6,2020-06-10,3.0,No,Bachelor's,Austin
+EMP8801,Richard Stewart,Sales,Account Manager,Male,32,71816.0,8,2017-01-26,4.0,Yes,Bachelor's,New York
+EMP3692,Raymond Young,Marketing,Content Strategist,Male,22,50000.0,1,2024-08-08,4.0,No,Bachelor's,San Francisco
+EMP8080,Ronald Brown,Operations,Operations Manager,Male,43,61348.0,11,2014-07-01,,No,Master's,Dallas
+EMP2025,Emma Wilson,Operations,Supply Chain Analyst,Male,37,55751.0,6,2019-04-15,2.0,No,Bachelor's,San Francisco
+EMP6134,Scott Roberts,Sales,Sales Manager,Male,42,79149.0,12,2013-08-20,2.0,No,Master's,Boston
+EMP2388,Gregory Moore,Human Resources,HR Manager,Male,23,,1,2025-06-23,2.0,Yes,Master's,Boston
+EMP7286,Eric White,Marketing,Content Strategist,Female,39,74809.0,9,2017-09-06,2.0,Yes,Bachelor's,New York
+EMP6882,Mary Morgan,Engineering,QA Engineer,Female,36,79416.0,2,2023-07-22,4.0,No,Bachelor's,Boston
+EMP1505,Mark Nguyen,Engineering,Data Engineer,Male,26,80443.0,3,2023-08-19,4.0,No,Bachelor's,New York
+EMP2871,Paul Cox,Operations,Logistics Coordinator,Male,35,61895.0,10,2016-12-15,3.0,No,Bachelor's,Dallas
+EMP5055,Joshua Jones,Finance,Accountant,Female,32,94180.0,8,2018-08-28,4.0,No,Master's,Boston
+EMP6744,Alexander Brooks,Sales,Sales Executive,Female,32,52428.0,8,2018-04-26,3.0,Yes,Bachelor's,Austin
+EMP5794,Donna Peterson,Engineering,Software Engineer,Male,31,94662.0,6,2019-01-09,4.0,Yes,Master's,Chicago
+EMP3396,Julie Adams,Operations,Supply Chain Analyst,Male,41,80625.0,13,2013-10-21,3.0,No,Bachelor's,San Francisco
+EMP2525,Rebecca Bailey,Operations,Supply Chain Analyst,Female,22,44103.0,1,2024-08-16,1.0,No,,San Francisco
+EMP8511,Diane Ross,Sales,Sales Executive,Female,22,47798.0,1,2024-04-14,3.0,Yes,Bachelor's,Boston
+EMP3139,Larry Morgan,Operations,Supply Chain Analyst,Female,36,73915.0,8,2018-02-21,3.0,Yes,Master's,Seattle
+EMP8479,James Collins,Engineering,Data Engineer,Female,35,117752.0,9,2016-03-28,2.0,No,Bachelor's,Austin
+EMP3711,Michael Turner,Sales,Sales Manager,Female,36,,2,2024-07-21,1.0,Yes,Bachelor's,Boston
+EMP4705,Eric Coleman,Finance,Financial Analyst,Female,50,100933.0,11,2015-07-23,1.0,No,Master's,New York
+EMP2690,Kenneth Mitchell,IT,IT Support,Male,36,94940.0,13,2013-11-22,2.0,No,High School,San Francisco
+EMP3688,Jeffrey Hall,Sales,Sales Manager,Female,27,48185.0,4,2021-10-22,2.0,No,Bachelor's,New York
+EMP7291,Brian Collins,HR,HR Manager,Male,55,66300.0,10,2016-04-18,3.0,No,Bachelor's,San Francisco
+EMP1439,Raymond Hill,Engineering,Data Engineer,Female,33,103489.0,9,2016-11-02,4.0,Yes,,Chicago
+EMP9185,Diane James,Engineering,Software Engineer,Female,41,108610.0,17,2008-03-13,3.0,No,Master's,Dallas
+EMP8717,Barbara Williams,sales,Sales Executive,Male,24,40000.0,1,2025-01-26,3.0,Yes,,Dallas
+EMP7806,Eric Perry,Finance,CFO,Male,22,61941.0,1,2025-05-03,3.0,No,Bachelor's,Dallas
+EMP3545,Jonathan Adams,Finance,CFO,Female,33,70086.0,5,2021-05-23,5.0,No,Bachelor's,Seattle
+EMP2900,Ryan Brooks,Sales,Account Manager,Female,41,58395.0,7,2019-02-01,4.0,Yes,PhD,Boston
+EMP9474,Patrick King,ENGINEERING,Data Engineer,Female,49,84345.0,1,2024-12-04,1.0,No,Bachelor's,New York
+EMP5308,Julie Peterson,Sales,Account Manager,Male,26,52162.0,3,2022-01-16,4.0,Yes,Bachelor's,Dallas
+EMP2685,Emma Henderson,Sales,Sales Executive,Female,32,38651.0,1,2025-01-28,2.0,Yes,Bachelor's,Chicago
+EMP3932,John Howard,Operations,Supply Chain Analyst,Female,35,56067.0,8,2017-04-11,,No,Master's,Boston
+EMP7108,Sarah Murphy,Sales,Sales Executive,Male,35,49480.0,3,2023-07-03,4.0,No,Master's,Austin
+EMP6362,Susan Howard,Finance,Accountant,Male,34,71897.0,3,2022-12-20,2.0,Yes,PhD,Dallas
+EMP4201,Joyce Cox,Operations,Operations Manager,Male,34,55793.0,7,2018-01-08,3.0,No,Master's,New York
+EMP6488,James Barnes,HR,Talent Acquisition Specialist,Female,46,46535.0,11,2015-04-17,3.0,No,PhD,Chicago
+EMP5584,Susan Garcia,IT,Network Engineer,Male,44,55000.0,4,2021-08-24,1.0,Yes,Bachelor's,Dallas
+EMP7461,Barbara Ramirez,Marketing,SEO Analyst,Female,37,73818.0,14,2012-04-10,3.0,No,Master's,San Francisco
+EMP6345,Kenneth Flores,Engineering,Software Engineer,Female,23,67165.0,1,2025-10-04,2.0,No,,Boston
+EMP6870,Anthony Flores,HR,HR Executive,Female,32,45780.0,2,2024-03-26,4.0,No,High School,Dallas
+EMP6370,Charles Lopez,Sales,Account Manager,Male,42,48693.0,1,2025-11-10,2.0,No,High School,Seattle
+EMP8408,Pamela Washington,Marketing,Marketing Manager,Male,29,57484.0,5,2021-02-01,1.0,No,Bachelor's,Chicago
+EMP7563,Deborah Coleman,Sales,Sales Manager,Male,30,58740.0,5,2020-02-01,5.0,Yes,Master's,Dallas
+EMP3110,Susan Nelson,Engineering,QA Engineer,Male,32,85592.0,3,2022-12-13,3.0,No,Bachelor's,Austin
+EMP4517,Betty Scott,Engineering,Data Engineer,Male,40,144130.0,15,2011-11-10,3.0,No,Bachelor's,New York
+EMP5583,Stephanie Moore,Finance,CFO,Female,48,65540.0,5,2021-11-26,1.0,No,Master's,Seattle
+EMP9921,Gary Hall,IT,Network Engineer,Male,39,56204.0,1,2024-03-01,3.0,Yes,Master's,Dallas
+EMP5602,Linda Reed,Marketing,Content Strategist,Female,22,58297.0,1,2025-02-08,2.0,No,PhD,New York
+EMP4594,Emma Roberts,HR,HR Manager,Male,30,53698.0,2,2023-12-23,3.0,No,Master's,Austin
+EMP3328,Larry Harris,IT,System Administrator,Male,45,60202.0,6,2020-08-02,1.0,Yes,Bachelor's,Boston
+EMP8831,James Nelson,IT,IT Support,Female,24,66259.0,1,2024-12-06,4.0,No,High School,Boston
+EMP3320,Joseph Cooper,IT,IT Support,Male,22,55000.0,1,2024-10-04,3.0,No,PhD,San Francisco
+EMP8157,Diane Morgan,Sales,Sales Executive,Female,30,60924.0,7,2018-04-22,2.0,Yes,Master's,Chicago
+EMP3911,Joyce Smith,IT,Network Engineer,Male,42,102681.0,16,2010-03-20,3.0,No,Master's,San Francisco
+EMP2705,Angela Jackson,HR,HR Manager,Male,32,50112.0,3,2022-03-21,4.0,Yes,Master's,San Francisco
+EMP6500,Cynthia Johnson,Engineering,Data Engineer,Female,52,99251.0,7,2018-05-26,1.0,Yes,Master's,Chicago
+EMP7783,Angela Carter,HR,HR Executive,Male,36,67141.0,13,2012-10-21,4.0,Yes,Bachelor's,Dallas
+EMP1547,Donna Williams,HR,HR Manager,Male,24,47271.0,1,2025-07-06,4.0,No,Master's,New York
+EMP6536,Scott Brooks,IT,Network Engineer,Male,36,60444.0,4,2022-10-14,2.0,Yes,Bachelor's,Chicago
+EMP7705,Heather Howard,Sales,Sales Manager,Male,51,111462.0,20,2005-05-08,2.0,Yes,Bachelor's,Seattle
+EMP3516,Michael Campbell,Engineering,Software Engineer,Male,37,123884.0,9,2016-04-04,1.0,Yes,Bachelor's,New York
+EMP8758,Joseph Flores,Operations,Logistics Coordinator,Male,26,53602.0,3,2022-02-21,3.0,Yes,Master's,Austin
+EMP4056,Cynthia Garcia,Engineering,QA Engineer,Male,22,75000.0,1,2024-10-02,2.0,No,Bachelor's,San Francisco
+EMP6632,Brenda Evans,Legal,Legal Counsel,Female,32,98797.0,6,2019-09-14,4.0,No,Master's,Chicago
+EMP8803,Joshua Hernandez,Finance,CFO,Male,30,60840.0,3,2023-02-25,3.0,No,Bachelor's,Chicago
+EMP4157,Thomas Garcia,Finance,CFO,Male,45,77670.0,7,2019-10-09,3.0,No,Master's,New York
+EMP7358,Pamela Turner,Marketing,SEO Analyst,Male,27,72257.0,3,2023-12-20,3.0,No,Bachelor's,Chicago
+EMP3428,Larry Ramirez,Sales,Sales Executive,Female,35,47133.0,3,2023-05-28,3.0,No,Bachelor's,Seattle
+EMP8750,John Thompson,Engineering,Data Engineer,Female,30,90035.0,4,2021-01-13,3.0,Yes,Master's,Austin
+EMP7102,Robert Baker,Operations,Logistics Coordinator,Male,22,51639.0,1,2024-12-22,1.0,No,Bachelor's,San Francisco
+EMP8259,Michelle Wright,Sales,Sales Manager,Female,34,75003.0,8,2018-08-07,3.0,No,Bachelor's,Austin
+EMP9442,Christopher Rodriguez,HR,Talent Acquisition Specialist,Male,22,45000.0,1,2025-03-07,4.0,Yes,Bachelor's,New York
+EMP8478,Michael Campbell,Sales,Account Manager,Male,40,61446.0,5,2020-09-13,3.0,Yes,High School,Austin
+EMP9008,Scott Flores,Engineering,QA Engineer,Female,22,85062.0,1,2024-06-06,2.0,No,Bachelor's,New York
+EMP7333,Michael Lee,IT,IT Support,Female,34,61644.0,3,2023-11-07,3.0,Yes,Master's,Dallas
+EMP1145,Jacob Taylor,Sales,Sales Manager,Female,43,85535.0,15,2011-05-20,3.0,No,Master's,Seattle
+EMP7168,Brian Morris,Engineering,QA Engineer,Male,39,138952.0,12,2013-10-04,1.0,No,PhD,Dallas
+EMP7131,Pamela Bennett,Sales,Account Manager,Male,31,56141.0,4,2022-08-03,3.0,Yes,Bachelor's,Austin
+EMP5278,Janet Long,Legal,Compliance Officer,Male,38,91460.0,3,2023-01-26,4.0,No,Bachelor's,Austin
+EMP3292,Patrick Brown,Sales,Account Manager,Male,41,43778.0,1,2024-07-13,4.0,No,PhD,Dallas
+EMP4111,Amanda Patterson,Sales,Sales Manager,Male,26,54823.0,3,2022-11-12,3.0,No,Master's,Boston
+EMP3967,Donna Gonzalez,finance,CFO,Male,44,123796.0,18,2008-11-11,4.0,No,Bachelor's,Dallas
+EMP6031,Laura Nelson,HR,Talent Acquisition Specialist,Male,42,45000.0,1,2025-08-02,4.0,No,PhD,New York
+EMP8736,Matthew Murphy,Engineering,QA Engineer,Male,23,83168.0,1,2024-01-28,4.0,Yes,Bachelor's,Seattle
+EMP8496,Charles Green,IT,IT Support,Female,36,65226.0,5,2020-06-21,3.0,Yes,Bachelor's,Chicago
+EMP3762,Emma Lee,Marketing,Marketing Manager,Male,32,57972.0,3,2022-11-14,3.0,No,Bachelor's,New York
+EMP9745,Margaret Hughes,HR,HR Manager,Female,46,,8,2018-01-22,4.0,Yes,Master's,Austin
+EMP3112,Jessica Roberts,Marketing,SEO Analyst,Male,41,81030.0,12,2014-05-10,3.0,No,Bachelor's,Seattle
+EMP3192,Amanda Morgan,HR,HR Manager,Male,35,73696.0,12,2013-01-08,2.0,No,Bachelor's,New York
+EMP9267,Nancy Thomas,HR,Talent Acquisition Specialist,Female,44,54572.0,9,2016-11-09,3.0,No,,New York
+EMP1323,Michael Jenkins,Engineering,QA Engineer,Male,53,157278.0,21,2004-08-23,3.0,No,Master's,Austin
+EMP7895,Raymond Gonzalez,Sales,Account Manager,Female,22,38794.0,1,2025-07-27,3.0,No,Bachelor's,Dallas
+EMP2741,Angela Sanchez,Sales,Account Manager,Female,31,44392.0,3,2023-06-23,2.0,Yes,PhD,San Francisco
+EMP8875,Kevin Walker,Engineering,Software Engineer,Female,26,,1,2024-03-03,1.0,No,PhD,San Francisco
+EMP4787,Ryan Nguyen,Engineering,Software Engineer,Male,34,98248.0,5,2021-01-28,2.0,No,Bachelor's,San Francisco
+EMP2898,Richard Garcia,Engineering,Data Engineer,Female,26,90720.0,3,2023-06-12,5.0,Yes,Master's,Austin
+EMP6615,Betty Anderson,Finance,Accountant,Male,42,122129.0,18,2007-12-28,3.0,No,Master's,Chicago
+EMP2852,Thomas Perry,Sales,Sales Executive,Male,53,52282.0,5,2020-10-22,3.0,No,Master's,Boston
+EMP1472,Maria Hughes,Legal,Legal Counsel,Male,36,110800.0,8,2017-02-14,3.0,Yes,Master's,New York
+EMP9598,Evelyn Peterson,Sales,Sales Executive,Female,22,41291.0,1,2024-09-17,3.0,No,Master's,Seattle
+EMP6664,Raymond Henderson,Sales,Sales Executive,Female,30,54425.0,6,2020-01-21,3.0,No,Bachelor's,Chicago
+EMP2226,Gary Adams,Engineering,DevOps Engineer,Male,31,106774.0,8,2018-09-21,3.0,No,Bachelor's,Seattle
+EMP8341,Susan Bell,Finance,Financial Analyst,Female,46,105280.0,17,2009-02-13,3.0,Yes,,Boston
+EMP5990,Shirley Ward,Engineering,QA Engineer,Female,37,79711.0,4,2021-01-27,3.0,No,Master's,Seattle
+EMP6952,Julie Flores,Engineering,Data Engineer,Male,36,92139.0,8,2017-11-26,2.0,No,Master's,New York
+EMP3689,Angela Moore,Operations,Supply Chain Analyst,Female,28,50291.0,5,2021-05-20,2.0,No,Bachelor's,Dallas
+EMP4122,Julie Baker,Engineering,QA Engineer,Male,30,100352.0,7,2019-08-15,4.0,No,Bachelor's,Seattle
+EMP1071,Anna Flores,Engineering,QA Engineer,Female,39,121536.0,9,2016-09-25,2.0,No,Master's,Chicago
+EMP2696,Stephanie Barnes,Sales,Account Manager,Male,33,48584.0,4,2021-07-20,5.0,No,Bachelor's,Austin
+EMP5819,Cynthia Moore,Engineering,DevOps Engineer,Female,42,103075.0,10,2015-12-24,3.0,Yes,Master's,Austin
+EMP6657,Gregory Taylor,Legal,Legal Counsel,Male,30,101419.0,6,2019-12-04,4.0,No,Master's,San Francisco
+EMP7839,Gregory Washington,IT,Network Engineer,Male,22,55000.0,1,2024-01-17,2.0,Yes,Bachelor's,New York
+EMP4275,Paul Butler,Operations,Logistics Coordinator,Female,31,60334.0,6,2020-01-23,2.0,No,Bachelor's,Seattle
+EMP2679,Brandon Henderson,Operations,Operations Manager,Female,22,47128.0,1,2024-04-17,4.0,Yes,Master's,Seattle
+EMP7349,Laura Coleman,HR,Talent Acquisition Specialist,Male,39,77983.0,14,2011-04-20,5.0,No,Bachelor's,Chicago
+EMP7025,Virginia Cox,Operations,Operations Manager,Female,38,68296.0,13,2013-05-15,4.0,Yes,Bachelor's,Boston
+EMP2955,Timothy Garcia,Finance,CFO,Male,43,119288.0,13,2013-10-28,2.0,No,Master's,Chicago
+EMP1654,Lisa Adams,Sales,Sales Manager,Female,29,58151.0,6,2019-08-26,3.0,No,Bachelor's,Chicago
+EMP4012,Eric Rodriguez,Operations,Operations Manager,Male,33,53777.0,4,2021-02-12,2.0,Yes,Bachelor's,Austin
+EMP5809,Sandra Butler,Sales,Account Manager,Female,29,53751.0,5,2021-02-22,2.0,No,PhD,Chicago
+EMP6258,Timothy Anderson,Finance,CFO,Female,35,68649.0,1,2025-09-27,3.0,No,Bachelor's,Austin
+EMP4154,Michelle Bailey,Engineering,Software Engineer,Male,41,128169.0,18,2008-11-03,2.0,No,Bachelor's,San Francisco
+EMP7950,Jessica Clark,Marketing,Content Strategist,Female,24,54844.0,1,2024-11-27,4.0,Yes,Bachelor's,Austin
+EMP1620,Susan Martinez,Engineering,DevOps Engineer,Female,46,82206.0,3,2023-05-14,3.0,No,High School,San Francisco
+EMP2938,Jonathan Smith,Sales,Sales Manager,Male,36,94472.0,13,2013-12-28,1.0,No,Bachelor's,Dallas
+EMP5937,Katherine Lopez,Engineering,QA Engineer,Male,44,136080.0,20,2006-08-06,3.0,Yes,Bachelor's,Dallas
+EMP9941,Donna Price,Engineering,DevOps Engineer,Female,31,83540.0,3,2023-09-28,2.0,Yes,Master's,Boston
+EMP9970,David Flores,Engineering,DevOps Engineer,Male,32,101949.0,6,2020-03-06,2.0,No,Bachelor's,Chicago
+EMP1891,Stephen Rogers,Sales,Sales Executive,Male,44,40000.0,1,2025-05-04,2.0,No,PhD,Austin
+EMP3100,Catherine Wood,Engineering,DevOps Engineer,Female,37,69412.0,1,2025-06-16,3.0,No,Master's,Boston
+EMP6971,Kenneth Collins,Engineering,DevOps Engineer,Male,47,145437.0,17,2009-12-24,3.0,No,Bachelor's,San Francisco
+EMP6432,Amy Rogers,Finance,Accountant,Male,22,61014.0,1,2025-03-21,3.0,No,Master's,Chicago
+EMP9824,Margaret King,Operations,Supply Chain Analyst,Male,23,45000.0,1,2025-01-28,3.0,Yes,Master's,Seattle
+EMP4485,John Howard,Engineering,QA Engineer,Female,40,91011.0,4,2022-06-13,4.0,No,Bachelor's,Seattle
+EMP9210,Shirley Lopez,Finance,CFO,Male,36,87187.0,9,2017-10-22,2.0,No,Bachelor's,Chicago
+EMP3395,Raymond Hughes,Marketing,SEO Analyst,Male,33,65512.0,10,2015-04-03,2.0,Yes,Master's,Boston
+EMP6918,Stephanie Reed,IT,IT Support,Male,49,,10,2015-02-23,5.0,No,Bachelor's,San Francisco
+EMP5314,Justin Cox,Marketing,SEO Analyst,Female,42,58886.0,5,2020-10-21,1.0,Yes,PhD,Chicago
+EMP9460,Rebecca Rivera,Operations,Logistics Coordinator,Male,24,53785.0,1,2024-10-01,3.0,Yes,Bachelor's,New York
+EMP9430,Samuel Scott,Engineering,Data Engineer,Male,39,87346.0,3,2023-11-08,3.0,No,Bachelor's,San Francisco
+EMP8844,Amy Clark,Sales,Sales Manager,Female,37,70203.0,11,2015-04-02,3.0,Yes,Bachelor's,Boston
+EMP3406,Linda Perez,Engineering,Data Engineer,Male,38,124107.0,10,2015-10-19,3.0,No,Master's,Dallas
+EMP5644,David Ramirez,Finance,Accountant,Female,36,98242.0,11,2015-04-27,2.0,No,Master's,Boston
+EMP9369,Kimberly Perez,Sales,Account Manager,Female,26,39483.0,1,2025-04-13,2.0,Yes,Master's,Boston
+EMP7877,Lisa Watson,ENGINEERING,QA Engineer,Female,29,94013.0,2,2024-09-17,1.0,No,PhD,Boston
+EMP1019,Gregory Wood,Finance,Accountant,Male,29,74293.0,4,2022-12-17,3.0,No,Bachelor's,Dallas
+EMP7246,Brian Ramirez,Operations,Supply Chain Analyst,Female,41,49428.0,6,2019-03-09,2.0,No,Bachelor's,Boston
+EMP7695,Steven Harris,Engineering,Software Engineer,Female,32,72480.0,1,2025-09-01,2.0,No,Bachelor's,New York
+EMP3535,Eric Wood,Sales,Account Manager,Female,31,39930.0,5,2020-10-12,5.0,Yes,Bachelor's,Boston
+EMP8904,Daniel Mitchell,Marketing,SEO Analyst,Male,43,83007.0,18,2007-10-12,4.0,No,Bachelor's,Dallas
+EMP2951,Evelyn Robinson,Finance,CFO,Female,27,58235.0,1,2025-04-17,3.0,No,Master's,San Francisco
+EMP1852,Christopher Roberts,Legal,Legal Counsel,Female,54,123842.0,17,2009-08-20,1.0,Yes,Bachelor's,New York
+EMP7296,Rebecca Brooks,Sales,Account Manager,Female,33,49205.0,4,2022-03-21,1.0,No,PhD,Boston
+EMP5685,Matthew Jones,Operations,Supply Chain Analyst,Male,27,49184.0,2,2024-10-06,4.0,No,Master's,Chicago
+EMP2422,Emily Phillips,HR,HR Executive,Male,26,47233.0,2,2024-09-01,4.0,Yes,Bachelor's,Austin
+EMP6703,Brian Scott,Engineering,Data Engineer,Male,42,97521.0,4,2021-10-01,2.0,Yes,Bachelor's,New York
+EMP9243,Donna Baker,IT,Network Engineer,Female,46,61879.0,1,2024-12-15,3.0,No,Master's,Dallas
+EMP8548,Virginia Brown,Marketing,SEO Analyst,Male,49,103993.0,21,2005-11-23,3.0,No,PhD,Boston
+EMP9776,Mary Perry,IT,IT Support,Male,42,80827.0,7,2018-11-24,4.0,Yes,PhD,Seattle
+EMP6142,Melissa Ramirez,IT,System Administrator,Male,35,,10,2016-08-24,2.0,No,Master's,Chicago
+EMP4755,Margaret Young,IT,System Administrator,Male,51,87521.0,13,2013-02-03,4.0,No,Master's,Dallas
+EMP9871,Jennifer Cook,HR,HR Executive,Male,32,47757.0,1,2024-08-06,5.0,No,Bachelor's,Chicago
+EMP3101,Michael Cooper,Operations,Logistics Coordinator,Female,29,49867.0,6,2020-09-12,4.0,Yes,PhD,San Francisco
+EMP9490,Ryan Green,Sales,Sales Executive,Female,26,42865.0,3,2022-10-04,3.0,Yes,Bachelor's,Chicago
+EMP5413,Jacob Brooks,HR,HR Manager,Male,34,69939.0,7,2019-07-23,4.0,No,Bachelor's,Seattle
+EMP3947,Emma Taylor,Legal,Legal Counsel,Female,27,92128.0,4,2021-04-18,3.0,Yes,PhD,Chicago
+EMP8749,Mary Thompson,Finance,Financial Analyst,Female,35,64849.0,3,2022-08-10,4.0,Yes,Bachelor's,Chicago
+EMP1983,Sandra Allen,Finance,CFO,Male,30,64945.0,1,2024-05-12,,No,Master's,Austin
+EMP1324,Jose Thomas,HR,Talent Acquisition Specialist,Female,32,46765.0,8,2018-10-19,3.0,No,Bachelor's,Austin
+EMP9363,Gary Flores,Finance,Financial Analyst,Male,42,100467.0,9,2016-08-21,5.0,No,Master's,Austin
+EMP7911,Benjamin Brooks,Marketing,Marketing Manager,Male,25,50000.0,2,2023-04-11,3.0,Yes,Bachelor's,San Francisco
+EMP7479,Paul Stewart,Operations,Logistics Coordinator,Female,22,50676.0,1,2024-07-06,1.0,No,Master's,San Francisco
+EMP2311,Anthony Perez,Finance,Financial Analyst,Male,43,,19,2006-09-02,1.0,No,Master's,New York
+EMP2702,Kimberly Kelly,Engineering,QA Engineer,Male,22,75000.0,1,2025-12-10,3.0,Yes,Bachelor's,Chicago
+EMP1468,John Barnes,HR,HR Executive,Female,46,80428.0,17,2008-09-09,2.0,No,Bachelor's,Boston
+EMP8480,Benjamin Washington,Sales,Sales Manager,Male,38,78986.0,14,2011-06-16,3.0,No,Bachelor's,Austin
+EMP7753,Kimberly Martin,HR,HR Manager,Male,30,53731.0,7,2019-06-10,3.0,Yes,PhD,Dallas
+EMP8816,Joshua Johnson,Operations,Logistics Coordinator,Female,37,51486.0,7,2019-09-12,4.0,No,Bachelor's,San Francisco
+EMP7385,Timothy Lewis,Engineering,QA Engineer,Female,39,99795.0,8,2017-05-21,4.0,No,Master's,Chicago
+EMP3238,Donna Anderson,Sales,Sales Manager,Male,22,44216.0,1,2024-04-11,1.0,Yes,Bachelor's,Chicago
+EMP2675,Andrew Wright,Engineering,QA Engineer,Female,32,88297.0,9,2017-02-05,2.0,Yes,Master's,Seattle
+EMP7084,Kathleen Perry,Operations,Logistics Coordinator,Male,41,49899.0,6,2020-01-09,4.0,Yes,Bachelor's,Chicago
+EMP5097,Timothy Johnson,Engineering,Data Engineer,Male,31,112363.0,8,2017-04-24,5.0,No,Master's,New York
+EMP9538,Catherine Clark,Finance,CFO,Female,22,58948.0,1,2024-03-21,4.0,No,Bachelor's,Seattle
+EMP5895,Margaret Campbell,IT,Network Engineer,Male,35,61019.0,5,2021-04-21,3.0,Yes,Master's,Boston
+EMP2960,Ronald Young,Engineering,Software Engineer,Female,32,88123.0,3,2022-12-20,4.0,Yes,Bachelor's,San Francisco
+EMP6544,Benjamin Davis,Engineering,Data Engineer,Female,47,94086.0,5,2021-03-16,5.0,No,Master's,Dallas
+EMP8187,Joyce Harris,Engineering,QA Engineer,Male,41,126589.0,9,2017-05-02,3.0,No,Bachelor's,San Francisco
+EMP9029,Matthew Torres,Engineering,DevOps Engineer,Male,38,117650.0,9,2016-05-28,,No,Master's,New York
+EMP9702,Lisa Flores,Engineering,DevOps Engineer,Male,32,86566.0,2,2023-01-25,3.0,No,Bachelor's,New York
+EMP6965,Christine Walker,HR,HR Manager,Female,34,52719.0,6,2019-04-17,4.0,Yes,Bachelor's,Seattle
+EMP6276,Joseph Gonzalez,Marketing,Marketing Manager,Male,33,66341.0,10,2016-03-28,1.0,Yes,Bachelor's,New York
+EMP7366,Raymond Morgan,Marketing,Content Strategist,Female,35,47029.0,1,2025-06-08,1.0,No,Bachelor's,Seattle
+EMP2310,Kathleen Price,Engineering,QA Engineer,Female,36,122279.0,12,2014-10-09,4.0,No,Bachelor's,Chicago
+EMP9511,Richard Gonzalez,Sales,Sales Manager,Male,42,51146.0,10,2016-09-22,2.0,No,Bachelor's,San Francisco
+EMP7802,Evelyn Wilson,Operations,Supply Chain Analyst,Male,28,48895.0,1,2024-12-22,3.0,Yes,Master's,Boston
+EMP7579,Nicholas Baker,Sales,Sales Manager,Female,43,46914.0,5,2020-06-11,5.0,No,Bachelor's,San Francisco
+EMP8054,Patrick Adams,Sales,Sales Manager,Male,37,58339.0,7,2018-09-24,2.0,No,Bachelor's,Seattle
+EMP1003,Patrick Jones,Legal,Legal Counsel,Male,33,104626.0,7,2018-01-10,5.0,No,Bachelor's,Dallas
+EMP5521,Stephen Bailey,Marketing,Content Strategist,Male,34,80182.0,7,2019-08-12,2.0,Yes,Master's,Chicago
+EMP4817,Steven Hill,Engineering,QA Engineer,Female,36,83351.0,1,2025-12-03,4.0,Yes,Master's,San Francisco
+EMP2562,Scott Bennett,HR,Talent Acquisition Specialist,Female,36,56632.0,9,2016-02-25,4.0,Yes,Master's,Seattle
+EMP2974,Ashley Washington,Sales,Sales Manager,Female,40,51533.0,7,2018-01-10,3.0,No,Bachelor's,San Francisco
+EMP4617,Lisa Miller,Sales,Account Manager,Female,28,49417.0,4,2022-04-14,3.0,Yes,Bachelor's,Boston
+EMP1807,Stephen Phillips,Engineering,QA Engineer,Male,34,120846.0,10,2016-03-16,3.0,No,Master's,Chicago
+EMP9589,Dorothy Young,Engineering,QA Engineer,Male,37,138594.0,11,2015-02-22,3.0,No,Bachelor's,Austin
+EMP1396,Carol Perez,Legal,Compliance Officer,Female,33,91912.0,4,2021-01-27,4.0,Yes,Master's,New York
+EMP2841,Raymond Miller,Engineering,Data Engineer,Female,43,142695.0,16,2009-01-11,2.0,No,High School,Chicago
+EMP9814,Sandra Clark,Marketing,SEO Analyst,Male,32,78719.0,8,2018-12-23,4.0,No,PhD,Boston
+EMP1712,Steven Perez,Engineering,Data Engineer,Female,35,70910.0,1,2024-01-15,1.0,Yes,Bachelor's,Dallas
+EMP6901,Jessica Williams,Engineering,QA Engineer,Male,26,75000.0,2,2023-09-23,1.0,Yes,Master's,Boston
+EMP2442,Betty Sanchez,Marketing,SEO Analyst,Female,27,61549.0,2,2024-01-08,3.0,No,Master's,New York
+EMP6681,Maria Rivera,HR,HR Executive,Male,29,45000.0,2,2023-01-21,2.0,Yes,PhD,New York
+EMP5590,Mark Martin,HR,HR Executive,Female,36,53048.0,9,2017-12-13,4.0,No,Master's,Seattle
+EMP4938,Emma Martin,Finance,Accountant,Female,29,77480.0,3,2022-08-18,4.0,No,Master's,Chicago
+EMP3262,Carol Jenkins,Sales,Sales Manager,Female,35,64107.0,6,2019-03-21,5.0,No,Master's,San Francisco
+EMP2939,Betty Green,IT,IT Support,Female,23,50068.0,1,2024-07-14,4.0,No,Master's,San Francisco
+EMP5485,Lisa Harris,Engineering,Data Engineer,Male,53,166025.0,19,2006-10-19,4.0,No,Bachelor's,New York
+EMP6886,David Jenkins,Operations,Operations Manager,Male,39,83571.0,16,2009-12-21,3.0,No,Bachelor's,Chicago
+EMP3683,Matthew Lewis,Engineering,Software Engineer,Female,32,111024.0,9,2016-04-24,2.0,Yes,Bachelor's,Seattle
+EMP9027,Frank Adams,IT,IT Support,Male,28,62203.0,3,2023-10-24,4.0,No,Bachelor's,San Francisco
+EMP9784,Anna Bennett,IT,IT Support,Male,28,55000.0,2,2023-08-27,4.0,No,Bachelor's,Boston
+EMP7481,Raymond Garcia,Marketing,Content Strategist,Female,36,65258.0,5,2021-04-10,4.0,No,Bachelor's,Chicago
+EMP7921,Donna Brooks,IT,Network Engineer,Male,47,81875.0,7,2019-08-27,3.0,Yes,Bachelor's,Chicago
+EMP9952,Karen Turner,Finance,Accountant,Male,27,62171.0,1,2024-10-23,4.0,No,Bachelor's,Austin
+EMP3686,Julie Hughes,Engineering,Software Engineer,Female,27,87872.0,3,2022-02-17,4.0,No,Master's,Chicago
+EMP7204,Stephen Carter,ENGINEERING,Data Engineer,Female,30,84736.0,4,2022-03-28,4.0,Yes,Bachelor's,San Francisco
+EMP8311,Andrew Sanders,Engineering,Data Engineer,Female,46,116446.0,13,2013-10-25,3.0,No,Bachelor's,New York
+EMP9084,Donald Ramirez,Sales,Account Manager,Male,36,78096.0,13,2012-02-20,3.0,Yes,Bachelor's,Boston
+EMP4401,Michael White,Engineering,DevOps Engineer,Male,44,160743.0,19,2007-11-19,5.0,No,PhD,New York
+EMP2784,Laura Thompson,Engineering,DevOps Engineer,Female,29,80390.0,4,2022-08-24,5.0,Yes,Bachelor's,Austin
+EMP7208,William Collins,IT,IT Support,Male,44,108629.0,19,2007-02-23,5.0,No,Bachelor's,Chicago
+EMP4425,Brandon Davis,Engineering,Software Engineer,Male,25,77621.0,2,2023-07-20,4.0,Yes,Master's,Boston
+EMP6797,Thomas Brooks,Marketing,Content Strategist,Female,41,58657.0,8,2017-08-26,3.0,No,PhD,New York
+EMP2936,Patricia Rogers,Sales,Sales Executive,Female,29,50007.0,4,2022-10-14,3.0,No,Master's,New York
+EMP4296,Frank Torres,Engineering,Software Engineer,Male,52,84116.0,5,2020-01-04,,No,Master's,Boston
+EMP1477,Daniel Harris,HR,HR Executive,Female,40,48030.0,4,2021-08-26,2.0,Yes,Bachelor's,Dallas
+EMP9797,Kevin Rogers,Operations,Logistics Coordinator,Female,44,75107.0,12,2014-09-10,4.0,No,High School,Boston
+EMP6434,Melissa Rodriguez,Legal,Compliance Officer,Female,30,77333.0,5,2020-07-21,2.0,No,Bachelor's,New York
+EMP6050,Alexander Green,Sales,Account Manager,Male,37,46390.0,2,2023-04-12,3.0,No,Bachelor's,Austin
+EMP3867,Joseph Mitchell,Operations,Operations Manager,Female,28,56978.0,3,2022-09-01,5.0,Yes,Bachelor's,Seattle
+EMP9579,Carol Adams,Engineering,Software Engineer,Female,42,151891.0,19,2007-04-24,3.0,No,Bachelor's,Austin
+EMP1721,Maria James,IT,System Administrator,Male,39,81398.0,5,2021-02-17,4.0,No,High School,Dallas
+EMP6114,Diane Clark,HR,HR Manager,Male,26,45143.0,2,2023-08-22,2.0,Yes,Bachelor's,New York
+EMP9422,Jessica Clark,Marketing,Content Strategist,Male,35,50000.0,1,2025-12-26,2.0,Yes,Bachelor's,Boston
+EMP6549,Brenda Stewart,Engineering,Software Engineer,Male,30,98238.0,4,2022-02-13,1.0,Yes,,Boston
+EMP8304,Brandon Rivera,HR,HR Manager,Female,37,57476.0,8,2018-08-19,,No,Bachelor's,Seattle
+EMP6085,Maria Bennett,Sales,Account Manager,Male,25,40676.0,2,2024-03-28,4.0,Yes,Bachelor's,Chicago
+EMP6412,Michelle Morris,Marketing,Marketing Manager,Male,48,,12,2013-08-15,4.0,No,Bachelor's,Boston
+EMP3087,Shirley Wilson,Finance,CFO,Female,35,,12,2013-09-21,3.0,No,Master's,Chicago
+EMP4992,Stephen Lee,Legal,Compliance Officer,Male,39,84256.0,4,2022-12-19,3.0,No,Master's,Austin
+EMP4869,Daniel Barnes,Sales,Sales Manager,Female,27,43952.0,2,2023-02-19,3.0,Yes,Bachelor's,Austin
+EMP7648,William James,Engineering,QA Engineer,Male,29,103147.0,4,2022-02-07,4.0,No,PhD,San Francisco
+EMP3403,Raymond Martin,Finance,Accountant,Male,30,60000.0,2,2023-04-07,4.0,No,Master's,San Francisco
+EMP5989,Sharon Long,Legal,Compliance Officer,Female,44,107534.0,11,2015-10-17,2.0,No,Bachelor's,Boston
+EMP1870,James Powell,Marketing,SEO Analyst,Male,29,63397.0,5,2020-01-08,3.0,No,Master's,San Francisco
+EMP7271,Rebecca Carter,Finance,Financial Analyst,Female,36,91758.0,11,2014-03-07,4.0,No,Bachelor's,Austin
+EMP3056,Karen Johnson,Engineering,Software Engineer,Male,26,75979.0,2,2023-11-14,5.0,Yes,Bachelor's,Dallas
+EMP7813,Ryan Perry,Sales,Account Manager,Female,22,42452.0,1,2024-09-14,3.0,Yes,Bachelor's,Boston
+EMP1121,Emma Bell,IT,IT Support,Female,52,78165.0,13,2012-07-18,1.0,Yes,Bachelor's,Austin
+EMP2854,Justin Cook,Legal,Legal Counsel,Male,34,124859.0,11,2014-08-17,1.0,No,Bachelor's,Seattle
+EMP2279,Maria Price,Marketing,Content Strategist,Male,31,72410.0,8,2018-06-18,4.0,No,Bachelor's,Seattle
+EMP6431,Laura Rivera,Legal,Compliance Officer,Male,35,95050.0,5,2021-12-20,4.0,No,Master's,New York
+EMP8752,Justin Perez,Marketing,Content Strategist,Female,39,58373.0,5,2021-05-16,3.0,No,Bachelor's,Chicago
+EMP5603,Emily Allen,Engineering,Software Engineer,Female,33,70696.0,2,2024-11-15,2.0,No,Bachelor's,Chicago
+EMP9640,John Baker,Legal,Legal Counsel,Female,26,99272.0,3,2023-08-25,4.0,No,,San Francisco
+EMP3740,Anthony Peterson,Operations,Logistics Coordinator,Male,43,53420.0,3,2022-02-02,2.0,Yes,Bachelor's,San Francisco
+EMP9724,Ashley Carter,Sales,Account Manager,Male,54,97774.0,19,2007-09-28,4.0,Yes,Master's,Seattle
+EMP6172,Anna Coleman,Legal,Legal Counsel,Female,35,81054.0,5,2020-07-20,4.0,No,Bachelor's,New York
+EMP5183,Janet Gray,Finance,CFO,Female,32,56866.0,1,2025-09-11,5.0,No,High School,New York
+EMP2113,Mary Evans,Engineering,Software Engineer,Female,35,119937.0,12,2013-04-24,2.0,Yes,Bachelor's,Boston
+EMP4552,Scott Price,Engineering,Software Engineer,Male,22,75000.0,1,2025-07-22,4.0,No,Master's,Chicago
+EMP2816,Heather White,Engineering,QA Engineer,Female,27,83942.0,3,2023-11-15,2.0,Yes,PhD,Dallas
+EMP6298,Steven Lee,Operations,Logistics Coordinator,Female,39,57215.0,11,2014-07-11,2.0,No,Bachelor's,New York
+EMP9056,Margaret Brooks,Finance,CFO,Male,33,73081.0,1,2025-09-25,3.0,No,Bachelor's,Seattle
+EMP5243,Jessica Jones,Engineering,DevOps Engineer,Female,30,71789.0,1,2025-08-05,1.0,Yes,Bachelor's,Chicago
+EMP6403,Ronald Peterson,Engineering,QA Engineer,Male,30,93096.0,5,2020-12-25,4.0,Yes,Bachelor's,Seattle
+EMP8898,Sarah Torres,Marketing,SEO Analyst,Male,35,73057.0,12,2013-07-02,3.0,No,Bachelor's,Boston
+EMP6571,David Morris,Operations,Logistics Coordinator,Female,38,60117.0,5,2021-09-02,4.0,No,Bachelor's,New York
+EMP8970,David Sanders,Finance,Financial Analyst,Male,38,104699.0,7,2019-01-24,5.0,No,Bachelor's,Dallas
+EMP9856,Samuel Flores,Marketing,SEO Analyst,Female,24,45362.0,1,2025-01-11,4.0,Yes,Bachelor's,Dallas
+EMP9570,Ryan Henderson,IT,Network Engineer,Male,44,99738.0,16,2010-02-02,4.0,No,High School,Boston
+EMP4976,Heather Wood,Engineering,Data Engineer,Female,30,70584.0,1,2024-02-15,4.0,Yes,Master's,New York
+EMP9145,Scott Brooks,Engineering,Data Engineer,Male,41,80623.0,3,2022-06-04,5.0,No,Bachelor's,Dallas
+EMP4493,Jennifer Ramirez,Engineering,Software Engineer,Male,23,80652.0,1,2025-07-06,4.0,No,Bachelor's,Boston
+EMP1666,Karen Gonzalez,Operations,Supply Chain Analyst,Female,27,45151.0,3,2023-01-16,1.0,No,Master's,Boston
+EMP5648,Laura Jenkins,Operations,Logistics Coordinator,Female,44,45528.0,3,2023-03-21,3.0,Yes,Bachelor's,San Francisco
+EMP1616,Scott White,Sales,Sales Manager,Female,25,37882.0,1,2024-06-14,2.0,Yes,Bachelor's,New York
+EMP6929,Brenda Murphy,Engineering,Data Engineer,Male,33,107513.0,4,2022-02-26,2.0,No,PhD,Seattle
+EMP3888,Christopher Ross,IT,IT Support,Female,28,49782.0,4,2021-04-14,3.0,No,Bachelor's,New York
+EMP9363,Gary Flores,Finance,Financial Analyst,Male,42,100467.0,9,2016-08-21,5.0,No,Master's,Austin
+EMP8007,Pamela Johnson,Engineering,Data Engineer,Male,22,85709.0,1,2024-10-18,2.0,Yes,Bachelor's,Dallas
+EMP8752,Justin Perez,Marketing,Content Strategist,Female,39,58373.0,5,2021-05-16,3.0,No,Bachelor's,Chicago
+EMP4157,Thomas Garcia,Finance,CFO,Male,45,77670.0,7,2019-10-09,3.0,No,Master's,New York
+EMP8450,Susan Barnes,Engineering,Software Engineer,Male,22,80676.0,1,2024-04-05,4.0,Yes,Master's,Boston
+EMP5949,Margaret Roberts,IT,IT Support,Male,39,130000.0,13,2012-10-10,5.0,No,PhD,San Francisco
+EMP7366,Raymond Morgan,Marketing,Content Strategist,Female,35,47029.0,1,2025-06-08,1.0,No,Bachelor's,Seattle
+EMP4608,James Martinez,Sales,Sales Executive,Male,40,47195.0,2,2024-06-03,3.0,Yes,Bachelor's,Boston
+EMP6345,Kenneth Flores,Engineering,Software Engineer,Female,23,67165.0,1,2025-10-04,2.0,No,Bachelor's,Boston
+EMP3911,Joyce Smith,IT,Network Engineer,Male,42,102681.0,16,2010-03-20,3.0,No,Master's,San Francisco

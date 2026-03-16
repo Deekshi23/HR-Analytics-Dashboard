@@ -1,0 +1,15 @@
+{
+    "total_employees": 1470,
+    "avg_salary": 112956.49795918367,
+    "avg_tenure": 4.562585034013606,
+    "gender_split": {
+        "Female": 0.45918367346938777,
+        "Male": 0.44285714285714284,
+        "Non-Binary": 0.08435374149659863,
+        "Prefer Not To Say": 0.013605442176870748
+    },
+    "top_performing_dept": "Human Resources",
+    "high_attrition_risk_dept": "Sales",
+    "correlation_satisfaction_performance": NaN,
+    "gender_pay_gap_p_value": 0.7045557888941643
+}

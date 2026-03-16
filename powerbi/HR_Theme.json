@@ -1,0 +1,56 @@
+{
+  "name": "HR Analytics Theme",
+  "dataColors": [
+    "#264653",
+    "#2a9d8f",
+    "#e9c46a",
+    "#f4a261",
+    "#e76f51",
+    "#457b9d",
+    "#a8dadc",
+    "#e63946"
+  ],
+  "background": "#ffffff",
+  "foreground": "#1e2130",
+  "tableAccent": "#2a9d8f",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "fontFamily": [{ "value": "Segoe UI" }]
+      }
+    },
+    "card": {
+      "*": {
+        "calloutValue": [{ "fontSize": 28, "bold": true }],
+        "border": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#2a9d8f" } }
+          }
+        ],
+        "background": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#f0fafa" } }
+          }
+        ]
+      }
+    },
+    "barChart": {
+      "*": {
+        "dataPoint": [
+          {
+            "defaultColor": { "solid": { "color": "#2a9d8f" } }
+          }
+        ]
+      }
+    },
+    "lineChart": {
+      "*": {
+        "lineStyles": [
+          { "lineColor": { "solid": { "color": "#e76f51" } }, "lineWidth": 3 }
+        ]
+      }
+    }
+  }
+}
